@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qorvlx.github.io/LUMERA/sitemap.xml
